@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="bmi-container">
+        <h1 align="center">Calculate BMI</h1>
+        <form id="bmi-form">
+            <input type="number" id="num1" name="weight" placeholder="Input weight(kg)" required>
+            <input type="number" id="num2" name="height" placeholder="Input height(cm)" required>
+        </form>
+        <button type="submit" class="btn-calculate" onclick="bmi()">Calculate</button>
+        <h2 align="center">| Result |</h2>
+        <p id="result" align="center"></p>
+        <h2 align="center">| Category |</h2>
+        <p id="result_category" align="center"></p>
+        <a href="index.html"><button class="btn-calculate" >Home</button></a>
+    </div>
+    <!--script-->
+    <script src="script.js"></script>
+</body>
+</html>

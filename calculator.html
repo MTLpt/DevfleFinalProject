@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <h1 align="center">Calculator</h1>
+    <div class="container-calculator">
+        <form id="calculator-form">
+            <input type="number" id="num1" name="num1" required>
+            <select id="operation" name="operation" required>
+                <option value="add">+</option>
+                <option value="subtract">-</option>
+                <option value="multiply">×</option>
+                <option value="divide">÷</option>
+            </select>
+            <input type="number" id="num2" name="num2" required>
+        </form>
+        <button type="submit" class="btn-calculate" onclick="calculator()">Calculate</button>
+        <h2 align="center">| Result |</h2>
+        <p id="result" align="center"></p>
+    </div>
+    <a href="index.html"><button class="btn-calculate" >Home</button></a>
+    <!--script-->
+    <script src="script.js"></script>
+</body>
+</html>
