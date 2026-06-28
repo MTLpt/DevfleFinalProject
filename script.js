@@ -109,4 +109,13 @@ function aboutme(){
         document.getElementById("competition").innerHTML = data.competition;
         document.getElementById("ability").innerHTML = data.ability; 
     });
-}
+
+    fetch('https://dummyjson.com/products/search?q=phone')
+    .then(res => {
+        return res.json();
+    })
+    .then(data => {
+        document.getElementById("name_p").innerText = data.products[0].title;
+        document.getElementById("price_p").innerHTML = data.products[0].price;
+        document.getElementById("stock_p").innerHTML = data.products[0].stock;
+    });}
